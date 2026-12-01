@@ -1,15 +1,19 @@
 import { Link } from "@tanstack/react-router";
 import { ChevronRight } from "lucide-react";
+import lightBg from "@/assets/light_background.jpg.asset.json";
 
 export function PageHero({ eyebrow, title, text, image }: { eyebrow: string; title: string; text: string; image: string }) {
   return (
-    <section className="relative isolate overflow-hidden bg-primary text-primary-foreground curve-bottom">
-      <img src={image} alt="" className="absolute inset-0 -z-10 h-full w-full object-cover opacity-30" fetchPriority="high" />
-      <div className="absolute inset-0 -z-10 bg-linear-to-r from-primary via-primary/90 to-primary/40" />
-      <div className="container-x py-24 md:py-32">
-        <nav className="flex items-center gap-2 text-sm opacity-80"><Link to="/" className="hover:text-accent">Home</Link><ChevronRight className="size-4" /><span>{eyebrow}</span></nav>
-        <h1 className="mt-5 max-w-3xl font-display text-4xl font-bold leading-tight md:text-6xl">{title}</h1>
-        <p className="mt-5 max-w-2xl text-lg opacity-85">{text}</p>
+    <section className="relative isolate overflow-hidden">
+      <img src={lightBg.url} alt="" fetchPriority="high" className="absolute inset-0 -z-10 h-full w-full object-cover" />
+      <div className="absolute inset-0 -z-10 bg-linear-to-r from-background via-background/85 to-background/40" />
+      <div className="container-x grid items-center gap-10 py-14 md:py-20 lg:grid-cols-[1.1fr_1fr]">
+        <div>
+          <nav className="flex items-center gap-2 text-sm text-muted-foreground"><Link to="/" className="hover:text-accent">Home</Link><ChevronRight className="size-4" /><span className="text-primary">{eyebrow}</span></nav>
+          <h1 className="mt-5 text-[clamp(2.25rem,5.5vw,3.75rem)] font-bold leading-tight text-primary">{title}</h1>
+          <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">{text}</p>
+        </div>
+        <img src={image} alt="" className="aspect-[16/10] w-full rounded-[2.5rem] object-cover shadow-lift" />
       </div>
     </section>
   );

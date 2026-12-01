@@ -31,5 +31,6 @@ use the editor.
 
 ## Project rules
 - Shared header/footer live in src/components/site and wrap <Outlet /> in __root.tsx — one layout for all pages.
+- The mobile side menu is rendered outside <header>: the header's backdrop-blur would otherwise trap the fixed drawer inside it.
 - Site-wide content (nav, contact details, grades) lives in src/lib/site.ts so pages stay in sync; contact values are placeholders until the owner supplies them.
 - Buttons use the btn/btn-* utilities in src/styles.css for a consistent pill style.

@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Check, Layers } from "lucide-react";
+import { Check } from "lucide-react";
 import slab from "@/assets/slab.jpg.asset.json";
 import { PageHero, Eyebrow } from "@/components/site/PageHero";
 import { CtaBand } from "@/components/site/CtaBand";
@@ -31,9 +31,9 @@ function Products() {
       <section className="container-x">
         <Eyebrow>Specialty concrete</Eyebrow>
         <h2 className="mt-4 text-4xl font-bold text-primary">Mixes for demanding work</h2>
-        <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-10 grid gap-10 md:grid-cols-2">
           {specialties.map((s) => (
-            <div key={s.title} className="card-soft p-8"><span className="grid size-12 place-items-center rounded-2xl bg-accent-soft text-accent"><Layers className="size-6" /></span><h3 className="mt-5 text-xl font-bold text-primary">{s.title}</h3><p className="mt-2 text-sm text-muted-foreground">{s.text}</p></div>
+            <div key={s.title} className="border-l-2 border-accent pl-6"><h3 className="text-xl font-bold text-primary">{s.title}</h3><p className="mt-2 leading-relaxed text-muted-foreground">{s.text}</p></div>
           ))}
         </div>
       </section>

@@ -53,9 +53,3 @@ export function pageHead(title: string, description: string) {
   };
 }
 
-export const partners = [
-  { name: "Syed Abdul Azeem", role: "Managing Director", lead: true },
-  { name: "Syed Mahmood Ali", role: "Partner", lead: false },
-  { name: "Syed Mujahid Ali", role: "Partner", lead: false },
-  { name: "Raghu", role: "Partner", lead: false },
-];
