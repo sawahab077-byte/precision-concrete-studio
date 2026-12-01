@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Mail, MapPin, Phone, Quote } from "lucide-react";
-import hero from "@/assets/hero.jpg.asset.json";
+import heroBg from "@/assets/concrete_plant_hero.jpg.asset.json";
 import pour from "@/assets/pour.jpg.asset.json";
 import lab from "@/assets/lab.jpg.asset.json";
 import slab from "@/assets/slab.jpg.asset.json";
@@ -38,25 +38,21 @@ function Index() {
   return (
     <>
       {/* Hero */}
-      <section className="relative isolate overflow-hidden">
-        <img src={lightBg.url} alt="" fetchPriority="high" className="absolute inset-0 -z-10 h-full w-full object-cover" />
-        <div className="absolute inset-0 -z-10 bg-linear-to-r from-background via-background/80 to-background/30" />
-        <div className="container-x grid items-center gap-10 py-14 md:py-20 lg:grid-cols-[1fr_1.1fr] lg:py-28">
-          <div>
-            <h1 className="text-[clamp(2.5rem,7vw,4.75rem)] font-extrabold leading-[1.03] text-primary">
+      <section className="relative isolate flex min-h-[calc(100svh-5rem)] items-center overflow-hidden md:min-h-[calc(100svh-6rem)]">
+        <img src={heroBg.url} alt="Shree Rama ready-mix concrete batching plant with mixer truck" fetchPriority="high" className="absolute inset-0 -z-10 h-full w-full object-cover object-[78%_center]" />
+        <div className="absolute inset-0 -z-10 bg-linear-to-b from-background/90 via-background/60 to-background/10 md:bg-linear-to-r md:from-background/95 md:via-background/70 md:to-transparent" />
+        <div className="container-x py-16 md:py-24">
+          <div className="max-w-2xl">
+            <h1 className="text-[clamp(2.5rem,7vw,5rem)] font-extrabold leading-[1.03] text-primary">
               Shree Rama<br /><span className="text-accent">Ready Mix</span> Concrete
             </h1>
-            <p className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
+            <p className="mt-6 max-w-xl text-base leading-relaxed text-foreground/80 md:text-lg">
               Superior quality concrete, on-time delivery and stronger construction. We have successfully completed many projects across homes, commercial buildings, industries and infrastructure — and we are ready for yours.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link to="/contact" className="btn btn-dark">Request a Quote <ArrowRight className="size-4" /></Link>
-              <Link to="/projects" className="btn btn-outline">Our Projects</Link>
+              <Link to="/projects" className="btn btn-outline bg-background/70 backdrop-blur">Our Projects</Link>
             </div>
-          </div>
-          <div className="relative">
-            <div className="absolute -inset-3 rounded-[3rem] bg-accent/20 blur-2xl" />
-            <img src={hero.url} alt="Ready-mix concrete truck at the Shree Rama batching plant" fetchPriority="high" className="relative aspect-[16/11] w-full rounded-[2.5rem] object-cover shadow-lift" />
           </div>
         </div>
       </section>
