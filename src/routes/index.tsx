@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Mail, MapPin, Phone, Quote } from "lucide-react";
-import heroBg from "@/assets/concrete_plant_hero.jpg.asset.json";
+import heroBg from "@/assets/concrete_wall_background.jpg.asset.json";
 import pour from "@/assets/pour.jpg.asset.json";
 import lab from "@/assets/lab.jpg.asset.json";
 import slab from "@/assets/slab.jpg.asset.json";
@@ -39,8 +39,8 @@ function Index() {
     <>
       {/* Hero */}
       <section className="relative isolate flex min-h-[calc(100svh-5rem)] items-center overflow-hidden md:min-h-[calc(100svh-6rem)]">
-        <img src={heroBg.url} alt="Shree Rama ready-mix concrete batching plant with mixer truck" fetchPriority="high" className="absolute inset-0 -z-10 h-full w-full object-cover object-[78%_center]" />
-        <div className="absolute inset-0 -z-10 bg-linear-to-b from-background/90 via-background/60 to-background/10 md:bg-linear-to-r md:from-background/95 md:via-background/70 md:to-transparent" />
+        <img src={heroBg.url} alt="" fetchPriority="high" className="absolute inset-0 -z-10 h-full w-full object-cover object-left" />
+        <div className="absolute inset-0 -z-10 bg-linear-to-r from-background/50 via-background/20 to-transparent" />
         <div className="container-x py-16 md:py-24">
           <div className="max-w-2xl">
             <h1 className="text-[clamp(2.5rem,7vw,5rem)] font-extrabold leading-[1.03] text-primary">
